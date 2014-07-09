@@ -1,5 +1,1 @@
-Welcome to the niem-ndr-tools wiki.
-
-Relevant links:
-* [NIEM NDR versions](http://reference.niem.gov/niem/specification/naming-and-design-rules/)
-
+Please store documentation in MD files in the main git repository. This wiki is not in use.
