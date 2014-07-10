@@ -1,6 +1,4 @@
-1. Ensure the NIEM NDR Tools are installed:
-
-  See [[Installing the NIEM NDR Tools]]
+1. Ensure the [[NIEM NDR Tools are installed|Installing the NIEM NDR Tools]]
 1. Clear out any old tests:
 
   ```bash
