@@ -8,3 +8,4 @@ Available on github at https://github.com/webb/niem-ndr-tools
 There are several [NIEM NDR versions](http://reference.niem.gov/niem/specification/naming-and-design-rules/).
 
 [[Installing the NIEM NDR Tools]]
+[[Running tests]]
