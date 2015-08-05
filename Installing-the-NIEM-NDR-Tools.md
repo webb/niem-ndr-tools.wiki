@@ -17,6 +17,15 @@ make install
 
 There are packages that these tools need that may or may not be installed on your system. Please let us know if the diagnostics provided by the tools aren't sufficient to clarify what you need to install on your system.
 
+If you want to make the zip file:
+
+```bash
+./configure --prefix=$HOME/local
+make -f prerequisites.mk
+make
+make zip
+````
+
 ## Installing on Windows 7 with Cygwin
   
 1. Install Cygwin. 
