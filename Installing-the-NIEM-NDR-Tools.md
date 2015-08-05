@@ -1,4 +1,6 @@
-## General installation instructions
+You're probably best off using a pre-built distribution from [the GitHub releases for this package](https://github.com/webb/niem-ndr-tools/releases). You may want to build from source if you want a more recent version, or if you want to tweak rules for your own environment.
+
+## Building from source
 
 Clone the package
 
