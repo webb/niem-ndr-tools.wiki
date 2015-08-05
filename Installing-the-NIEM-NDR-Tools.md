@@ -1,3 +1,22 @@
+## General installation instructions
+
+Clone the package
+
+```bash
+git clone https://github.com/webb/niem-ndr-tools.git
+cd niem-ndr-tools
+````
+
+Pick a root directory into which the tools should be installed. e.g., `$HOME/local`:
+
+```bash
+./configure --prefix=$HOME/local
+make
+make install
+````
+
+There are packages that these tools need that may or may not be installed on your system. Please let us know if the diagnostics provided by the tools aren't sufficient to clarify what you need to install on your system.
+
 ## Installing on Windows 7 with Cygwin
   
 1. Install Cygwin. 
