@@ -38,6 +38,9 @@ make zip
   * curl
   * unzip
   * patch
+  * stow
+  * zip
+  * m4
 2. Clone the repository using git:
   
   In a Cygwin terminal:
