@@ -41,6 +41,7 @@ make zip
   * stow
   * zip
   * m4
+  * libxml
 2. Clone the repository using git:
   
   In a Cygwin terminal:
