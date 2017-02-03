@@ -1,4 +1,4 @@
-*CAUTION* these directions are outdated. Don't expect this to work. We will work on user-installability when we have time.
+**CAUTION**: these directions are outdated. Don't expect this to work. We will work on user-installability when we have time.
 
 You're probably best off using a pre-built distribution from [the GitHub releases for this package](https://github.com/webb/niem-ndr-tools/releases). You may want to build from source if you want a more recent version, or if you want to tweak rules for your own environment.
 
